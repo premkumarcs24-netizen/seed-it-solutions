@@ -15,8 +15,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-22 | [Q0.83 - Inverted Ascending Number Triangle Pattern](./Problems/Level-1/Math/Q0.83-inverted-ascending-number-triangle-pattern) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.83-inverted-ascending-number-triangle-pattern) |
 | 2026-12-22 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
+| 2026-12-22 | [Q0.83 - Inverted Ascending Number Triangle Pattern](./Problems/Level-1/Math/Q0.83-inverted-ascending-number-triangle-pattern) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.83-inverted-ascending-number-triangle-pattern) |
 | 2026-12-18 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-16 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/General/Q0.11-sum-of-two-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.11-sum-of-two-integers) |
