@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:52:54.579Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -169,7 +168,21 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:52:54.579Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T15:19:23.308Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-22T15:19:23.308Z"
 }
